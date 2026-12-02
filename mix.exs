@@ -57,7 +57,7 @@ defmodule Surgex.Mixfile do
       {:ex_machina, "~> 2.3", only: :test},
       {:inch_ex, "~> 2.0", only: [:dev, :test]},
       {:mock, "~> 0.2.1", only: :test},
-      {:postgrex, ">= 0.0.0", only: :test}
+      {:postgrex, ">= 0.22.4", only: :test}
     ] ++ optional_deps()
   end
 
